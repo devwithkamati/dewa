@@ -1,0 +1,47 @@
+name: Dewa
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  mobile_scanner: ^7.1.4
+  dio: ^5.9.1
+  shared_preferences: ^2.1.1
+  get: ^4.6.6   # ✅ ADD THIS LINE FOR GETX
+  flutter_native_splash: ^2.4.7
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  image_picker: 1.0.4
+  get_storage: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/onboarding_pay_contact.png
+    - assets/onboarding_success.png
+    - assets/onboarding_card.png
+    - assets/wallet2.png
+    - assets/transcation.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/logo.png
+  min_sdk_android: 21
+  remove_alpha_ios: true
